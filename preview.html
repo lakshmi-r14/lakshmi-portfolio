@@ -1,0 +1,686 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lakshmi Rajikumar — Interactive Developer Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./src/styles/theme.css" />
+  </head>
+  <body>
+    <header class="site-nav" id="siteNav">
+      <div class="container site-nav__inner">
+        <a href="#hero" class="brand-mark">
+          <span>Lakshmi Rajikumar</span>
+          <span class="brand-mark__dot" aria-hidden="true"></span>
+        </a>
+        <nav aria-label="Primary navigation">
+          <ul class="nav-links">
+            <li><a href="#about" class="nav-link" data-nav="about">About</a></li>
+            <li><a href="#experience" class="nav-link" data-nav="experience">Experience</a></li>
+            <li><a href="#skills" class="nav-link" data-nav="skills">Skills</a></li>
+            <li><a href="#projects" class="nav-link" data-nav="projects">Projects</a></li>
+            <li><a href="#scrapbook" class="nav-link" data-nav="scrapbook">Scrapbook</a></li>
+            <li><a href="#achievements" class="nav-link" data-nav="achievements">Achievements</a></li>
+            <li><a href="#contact" class="nav-link" data-nav="contact">Contact</a></li>
+          </ul>
+        </nav>
+        <span class="nav-pill">BCA → MCA</span>
+      </div>
+    </header>
+
+    <main style="padding-bottom: 120px">
+      <!-- HERO -->
+      <section id="hero" class="hero">
+        <div class="container hero__grid">
+          <div class="hero__copy">
+            <span class="eyebrow">MCA STUDENT · KERALA, INDIA · INTERACTIVE PORTFOLIO</span>
+            <h1 class="hero__headline">
+              <span class="hero__headline-top">HELLO, WORLD!</span>
+              <span class="hero__name-wrap">
+                I'm Lakshmi.
+                <svg class="hero__underline" viewBox="0 0 320 20" fill="none" preserveAspectRatio="none">
+                  <path d="M4 13C78 5 186 4 316 11" stroke="#D49A3A" stroke-width="4" stroke-linecap="round" />
+                  <path d="M18 17C96 11 212 10 296 15" stroke="#D96B5A" stroke-width="1.5" stroke-linecap="round" opacity="0.7" />
+                </svg>
+              </span>
+            </h1>
+            <p class="hero__intro">
+              First-year MCA student at Rajagiri College of Social Sciences, Kochi (2026–2028),
+              following a BCA at Devagiri College, Kozhikode (2023–2026). Passionate about C, Python,
+              web development, blockchain concepts, recruitment coordination, and creative problem-solving.
+            </p>
+            <div class="hero__ctas">
+              <a href="#about" class="btn btn--primary">Explore My Journey ↓</a>
+              <a href="#projects" class="btn btn--secondary">View Projects ↗</a>
+            </div>
+            <div class="hero__links">
+              <button type="button" class="secondary-link" data-notice="GitHub" data-msg="GitHub profile URL is not listed on the uploaded resume. Add your verified GitHub link here.">GitHub</button>
+              <span class="secondary-link__sep">·</span>
+              <a href="https://www.linkedin.com/in/lakshmi-r14/" target="_blank" rel="noopener noreferrer" class="secondary-link">LinkedIn ↗</a>
+              <span class="secondary-link__sep">·</span>
+              <button type="button" class="secondary-link" data-notice="Download Resume" data-msg="All resume details are now live on this page! Connect a hosted PDF file to enable direct downloads.">Download Resume</button>
+            </div>
+            <div class="hero-timeline">
+              <div class="hero-timeline__head">
+                <span class="mono-tag" style="color: var(--cobalt)">School (97.8%) → BCA → MCA</span>
+                <span class="mono-tag" style="color: var(--ink-muted)">[click to jump into trail]</span>
+              </div>
+              <div class="hero-timeline__track">
+                <button type="button" class="hero-node" data-jump-chapter="bca">
+                  <span class="hero-node__top"><span class="hero-node__dot hero-node__dot--teal"></span><span class="hero-node__deg">BCA</span></span>
+                  <span class="hero-node__inst">Devagiri College</span>
+                  <span class="hero-node__meta">2023 – 2026</span>
+                </button>
+                <div class="hero-timeline__bridge"><span class="hero-timeline__line"></span><span class="hero-timeline__arrow-note">next chapter →</span></div>
+                <button type="button" class="hero-node" data-jump-chapter="mca">
+                  <span class="hero-node__top"><span class="hero-node__dot hero-node__dot--cobalt"></span><span class="hero-node__deg">MCA</span></span>
+                  <span class="hero-node__inst">Rajagiri College of Social Sciences</span>
+                  <span class="hero-node__meta">2026 – 2028</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="collage">
+            <span class="collage__stamp">LAKSHMI R · VOL. 01</span>
+            <button type="button" class="polaroid collage__item collage__item--main" style="transform: rotate(-3deg)" data-lb-title="sunlit garden" data-lb-tag="PORTRAIT · 01" data-lb-img="./public/lakshmi-garden.jpg" data-lb-note="Featured on the MCA Rajagiri College chapter.">
+              <span class="polaroid__tape" style="transform: rotate(-7deg)"></span>
+              <div class="polaroid__frame polaroid__frame--teal">
+                <img src="./public/lakshmi-garden.jpg" alt="Lakshmi smiling in a garden" class="polaroid__photo" />
+                <span class="polaroid__zoom-badge">+</span>
+              </div>
+              <div class="polaroid__caption"><span class="polaroid__caption-text">sunlit garden</span><span class="polaroid__caption-date">Lakshmi</span></div>
+            </button>
+
+            <button type="button" class="polaroid collage__item collage__item--campus" style="transform: rotate(4.2deg)" data-lb-title="warm morning" data-lb-tag="PORTRAIT · 02" data-lb-img="./public/lakshmi-portrait.jpg" data-lb-note="Featured on the BCA Devagiri College chapter (2023–2026).">
+              <span class="polaroid__tape polaroid__tape--coral" style="transform: rotate(9deg)"></span>
+              <div class="polaroid__frame polaroid__frame--amber">
+                <img src="./public/lakshmi-portrait.jpg" alt="Lakshmi portrait" class="polaroid__photo" />
+                <span class="polaroid__zoom-badge">+</span>
+              </div>
+              <div class="polaroid__caption"><span class="polaroid__caption-text">warm morning</span><span class="polaroid__caption-date">2023–2026</span></div>
+            </button>
+
+            <button type="button" class="polaroid collage__item collage__item--desk" style="transform: rotate(2.2deg)" data-lb-title="study desk" data-lb-tag="WORKSPACE" data-lb-note="Reserved for a notebook, laptop, or campus coding snapshot.">
+              <span class="polaroid__tape polaroid__tape--teal" style="transform: rotate(-4deg)"></span>
+              <div class="polaroid__frame polaroid__frame--slate">
+                <span class="polaroid__label">PHOTO PLACEHOLDER</span>
+                <span class="polaroid__zoom-badge">+</span>
+              </div>
+              <div class="polaroid__caption"><span class="polaroid__caption-text">study desk</span><span class="polaroid__caption-date">Placeholder</span></div>
+            </button>
+
+            <div class="collage__annotation"><span class="hand-note">click to enlarge ↗</span></div>
+          </div>
+        </div>
+      </section>
+
+      <div class="hero-peek">
+        <div class="container hero-peek__inner">
+          <div class="hero-peek__title">
+            <span class="hero-peek__num">01 /</span>
+            <h2 class="hero-peek__heading">ABOUT &amp; JOURNEY — From School Captain to MCA at Rajagiri</h2>
+          </div>
+          <a href="#about" class="scroll-cue">scroll ↓</a>
+        </div>
+      </div>
+
+      <!-- ABOUT & SCHOOL JOURNEY -->
+      <section id="about" class="section section--alt">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <span class="section-index">01 / About Me &amp; My Journey</span>
+              <h2 class="section-title">From school days to Rajagiri</h2>
+            </div>
+            <p class="section-lead">
+              Tap any stepping-stone along my interactive trail — from School Captain (10th) and
+              97.8% in Higher Secondary Science through Devagiri BCA (2023–2026) and Rajagiri MCA
+              (2026–2028).
+            </p>
+          </div>
+
+          <div class="summary-strip">
+            <span class="mono-tag" style="color: var(--cobalt)">Professional Summary</span>
+            <p>
+              First-year Master of Computer Applications (MCA) student at Rajagiri College of Social
+              Sciences with a foundation in programming, database management and problem-solving.
+              Possess knowledge of C, Python, HTML, CSS and fundamental data structures, along with
+              exposure to Django and blockchain-based project development. Also bring professional
+              experience in recruitment coordination and content writing, supported by communication,
+              leadership and teamwork skills. Eager to apply technical knowledge, develop practical
+              solutions and grow in the IT industry.
+            </p>
+          </div>
+
+          <div class="journey-map">
+            <div class="journey-map__topbar">
+              <span class="mono-tag" style="color: var(--cobalt)">Interactive Story Map · Click a milestone</span>
+              <div class="journey-map__controls">
+                <button type="button" class="journey-nav-btn" id="prevChapterBtn">← Prev</button>
+                <span class="mono-tag" id="chapterCounter" style="color: var(--ink-muted)">04 / 04</span>
+                <button type="button" class="journey-nav-btn" id="nextChapterBtn">Next →</button>
+              </div>
+            </div>
+            <div class="journey-map__canvas" id="journeyCanvas">
+              <svg class="journey-map__svg" viewBox="0 0 1000 220" preserveAspectRatio="none">
+                <path d="M 120 150 C 230 150, 270 70, 380 70 C 490 70, 530 150, 640 150 C 750 150, 770 66, 880 66" fill="none" stroke="rgba(20,33,61,0.14)" stroke-width="18" stroke-linecap="round" />
+                <path d="M 120 150 C 230 150, 270 70, 380 70 C 490 70, 530 150, 640 150 C 750 150, 770 66, 880 66" fill="none" stroke="#355C8C" stroke-width="2.5" stroke-dasharray="8 10" stroke-linecap="round" />
+              </svg>
+              <div class="journey-walker" id="journeyWalker" style="left: 88%; top: 30%">
+                <img src="./public/mini-lakshmi-wave-black.png" id="journeyWalkerImg" alt="Mini Lakshmi on trail" />
+              </div>
+            </div>
+          </div>
+
+          <article class="chapter-card" id="chapterCard"></article>
+        </div>
+      </section>
+
+      <!-- EXPERIENCE -->
+      <section id="experience" class="section">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <span class="section-index">02 / Internship &amp; Experience</span>
+              <h2 class="section-title">Where I've contributed</h2>
+            </div>
+            <p class="section-lead">
+              Hands-on internship experience across recruitment coordination for major financial and
+              insurance clients, plus content writing for organisational communication.
+            </p>
+          </div>
+          <div class="experience-grid">
+            <article class="experience-card">
+              <div class="experience-card__top"><span class="status-badge status-badge--cobalt">Recruitment &amp; Operations</span></div>
+              <h3>EarlyJobs Pvt. Ltd.</h3>
+              <p class="experience-card__role">HR Recruiter Intern</p>
+              <ul class="resume-bullets">
+                <li>✓ <span>Conducted candidate interviews on behalf of client companies and supported recruitment activities.</span></li>
+                <li>✓ <span>Coordinated recruitment processes for Star Health and Allied Insurance.</span></li>
+                <li>✓ <span>Assisted in candidate hiring for HDFC Bank and Axis Bank roles.</span></li>
+                <li>✓ <span>Managed candidate screening, interview scheduling and follow-up activities.</span></li>
+              </ul>
+            </article>
+            <article class="experience-card">
+              <div class="experience-card__top"><span class="status-badge status-badge--teal">Writing &amp; Communication</span></div>
+              <h3>Marpu Foundation</h3>
+              <p class="experience-card__role">Content Writing Intern</p>
+              <ul class="resume-bullets">
+                <li>✓ <span>Contributed to content creation and supported organisational communication through writing activities.</span></li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section id="skills" class="section section--alt">
+        <div class="container">
+          <div class="section-header">
+            <div><span class="section-index">03 / Capabilities</span><h2 class="section-title">Skills &amp; Languages</h2></div>
+            <p class="section-lead">Technical languages, web tools, CS fundamentals, soft skills, and spoken languages directly from Lakshmi's resume.</p>
+          </div>
+          <div class="skills-grid">
+            <article class="skill-card"><div class="skill-card__top"><h3>Programming &amp; Web</h3><span class="skill-card__dot" style="background:#355C8C"></span></div><p>Core languages and web technologies from coursework and certifications.</p><div class="slot-pills"><span class="skill-pill">C</span><span class="skill-pill">Python</span><span class="skill-pill">HTML</span><span class="skill-pill">CSS</span><span class="skill-pill">Django (Basics)</span></div></article>
+            <article class="skill-card"><div class="skill-card__top"><h3>CS Fundamentals &amp; Tools</h3><span class="skill-card__dot" style="background:#2F7A78"></span></div><p>Technical foundations and everyday productivity &amp; design tools.</p><div class="slot-pills"><span class="skill-pill">Data Structures (Basics)</span><span class="skill-pill">DBMS</span><span class="skill-pill">MS Excel</span><span class="skill-pill">Canva</span></div></article>
+            <article class="skill-card"><div class="skill-card__top"><h3>Soft Skills</h3><span class="skill-card__dot" style="background:#D49A3A"></span></div><p>Strengths built across internships, School Captaincy, and TechFest teams.</p><div class="slot-pills"><span class="skill-pill">Communication</span><span class="skill-pill">Leadership</span><span class="skill-pill">Teamwork</span><span class="skill-pill">Problem Solving</span><span class="skill-pill">Time Management</span></div></article>
+            <article class="skill-card"><div class="skill-card__top"><h3>Languages</h3><span class="skill-card__dot" style="background:#D96B5A"></span></div><p>Spoken and written languages listed on Lakshmi's resume.</p><div class="slot-pills"><span class="skill-pill">English</span><span class="skill-pill">Malayalam</span></div></article>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section id="projects" class="section">
+        <div class="container">
+          <div class="section-header">
+            <div><span class="section-index">04 / Selected Work</span><h2 class="section-title">Projects Archive</h2></div>
+            <p class="section-lead">Featuring <strong>MediBlock – Hospital Management System</strong> (Blockchain Technology), plus open slots for future MCA builds.</p>
+          </div>
+          <div class="projects-grid">
+            <article class="project-card project-card--featured">
+              <div class="project-card__preview project-card__preview--featured"><span class="project-card__index">#01</span><span class="featured-badge">Academic · Blockchain</span></div>
+              <div class="project-card__body">
+                <span class="mono-tag" style="color:var(--teal)">Academic Project · Blockchain Technology</span>
+                <h3>MediBlock – Hospital Management System</h3>
+                <p>Blockchain-based hospital management system focused on secure, immutable, and transparent management of patient health records.</p>
+                <ul class="resume-bullets resume-bullets--compact">
+                  <li>✓ <span>Designed a blockchain-based hospital management system to support secure management of patient health records.</span></li>
+                  <li>✓ <span>Implemented the concept of secure and immutable storage of patient information.</span></li>
+                  <li>✓ <span>Focused on improving data privacy, integrity and transparency in healthcare record management.</span></li>
+                </ul>
+                <div class="slot-pills" style="margin-top:14px"><span class="skill-pill">Blockchain Technology</span><span class="skill-pill">Healthcare Records</span></div>
+              </div>
+            </article>
+            <article class="project-card"><div class="project-card__preview"><span class="project-card__index">#02</span><span class="polaroid__label">PROJECT PLACEHOLDER</span></div><div class="project-card__body"><span class="mono-tag" style="color:var(--teal)">Future Build · Rajagiri (2026–2028)</span><h3>Upcoming MCA Project — Placeholder</h3><p>Reserved slot for an upcoming postgraduate project using Python, Django, Flutter, or web technologies.</p><div class="slot-pills"><span class="slot-pill">Placeholder</span><span class="slot-pill">Add repo / demo later</span></div></div></article>
+            <article class="project-card"><div class="project-card__preview"><span class="project-card__index">#03</span><span class="polaroid__label">PROJECT PLACEHOLDER</span></div><div class="project-card__body"><span class="mono-tag" style="color:var(--teal)">Design &amp; Code · Placeholder</span><h3>Creative / UI Study — Placeholder</h3><p>Reserved slot for a future UI/UX design or frontend showcase matching Lakshmi's design certification.</p><div class="slot-pills"><span class="slot-pill">Placeholder</span><span class="slot-pill">Add case study later</span></div></div></article>
+          </div>
+        </div>
+      </section>
+
+      <!-- DRAGGABLE SCRAPBOOK -->
+      <section id="scrapbook" class="section section--alt">
+        <div class="container">
+          <div class="section-header">
+            <div><span class="section-index">05 / Personal Diary</span><h2 class="section-title">Interactive Scrapbook</h2></div>
+            <div style="justify-self:end;display:grid;gap:10px">
+              <p class="section-lead" style="justify-self:start">Drag any Polaroid to rearrange the desk, or click a frame to enlarge it in the lightbox!</p>
+              <button type="button" class="journey-nav-btn" style="justify-self:start" id="resetDeskBtn">↺ Reset desk layout</button>
+            </div>
+          </div>
+          <div class="scrapbook-wall" id="scrapbookWall"></div>
+        </div>
+      </section>
+
+      <!-- CERTIFICATIONS & ACHIEVEMENTS -->
+      <section id="achievements" class="section">
+        <div class="container">
+          <div class="section-header">
+            <div><span class="section-index">06 / Certifications &amp; Recognition</span><h2 class="section-title">Achievements &amp; Leadership</h2></div>
+            <p class="section-lead">Verified certifications, leadership milestones, design recognition, and stage participation straight from Lakshmi's resume.</p>
+          </div>
+          <div class="cert-grid">
+            <div class="cert-card"><div><span class="mono-tag" style="color:var(--teal)">Web Backend</span><h3>Python Django Certification</h3></div></div>
+            <div class="cert-card"><div><span class="mono-tag" style="color:var(--teal)">Design</span><h3>UI/UX Designing Certification</h3></div></div>
+            <div class="cert-card"><div><span class="mono-tag" style="color:var(--teal)">Mobile / Cross-Platform</span><h3>Flutter Certification</h3></div></div>
+          </div>
+          <div class="ledger">
+            <div class="ledger-row"><span class="ledger-row__idx">01</span><div><h3 class="ledger-row__title" style="font-size:1.25rem;font-family:var(--font-sans);font-weight:500">Served as School Captain in 10th Standard, demonstrating leadership and responsibility.</h3></div><span class="status-badge status-badge--cobalt ledger-row__date">Leadership</span><span>✦</span></div>
+            <div class="ledger-row"><span class="ledger-row__idx">02</span><div><h3 class="ledger-row__title" style="font-size:1.25rem;font-family:var(--font-sans);font-weight:500">Winner of a college-level Logo Designing Competition.</h3></div><span class="status-badge status-badge--cobalt ledger-row__date">Design Award</span><span>✦</span></div>
+            <div class="ledger-row"><span class="ledger-row__idx">03</span><div><h3 class="ledger-row__title" style="font-size:1.25rem;font-family:var(--font-sans);font-weight:500">Member of the Sponsorship Team for the Computer Science Department TechFest.</h3></div><span class="status-badge status-badge--cobalt ledger-row__date">Team &amp; Events</span><span>✦</span></div>
+            <div class="ledger-row"><span class="ledger-row__idx">04</span><div><h3 class="ledger-row__title" style="font-size:1.25rem;font-family:var(--font-sans);font-weight:500">Actively participated in arts, English recitation and anchoring activities.</h3></div><span class="status-badge status-badge--cobalt ledger-row__date">Arts &amp; Stage</span><span>✦</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" class="section section--alt">
+        <div class="container">
+          <div class="contact-panel">
+            <div>
+              <span class="section-index">07 / Say Hello</span>
+              <h2 class="section-title" style="margin-bottom:14px">Let's connect.</h2>
+              <p class="section-lead" style="justify-self:start;margin-bottom:14px">Eager to apply technical knowledge, develop practical solutions, and grow in the IT industry. Reach out directly below.</p>
+              <span class="hand-note" style="color:var(--teal)">📍 Kerala, India</span>
+            </div>
+            <div class="contact-links">
+              <a href="mailto:lakshmirajikumar005@gmail.com" class="contact-btn" style="text-decoration:none"><strong>lakshmirajikumar005@gmail.com</strong><span class="mono-tag" style="color:var(--teal)">Email ↗</span></a>
+              <a href="tel:7012975722" class="contact-btn" style="text-decoration:none"><strong>7012975722</strong><span class="mono-tag" style="color:var(--cobalt)">Call ↗</span></a>
+              <a href="https://www.linkedin.com/in/lakshmi-r14/" target="_blank" rel="noopener noreferrer" class="contact-btn" style="text-decoration:none"><strong>linkedin.com/in/lakshmi-r14/</strong><span class="mono-tag" style="color:var(--cobalt)">LinkedIn ↗</span></a>
+              <button type="button" class="contact-btn" data-notice="GitHub" data-msg="GitHub profile URL is not listed on the uploaded resume. Add your verified GitHub URL here."><strong>GitHub</strong><span class="mono-tag">Placeholder</span></button>
+              <button type="button" class="contact-btn" data-notice="Download Resume PDF" data-msg="All resume content is now live on this portfolio. Connect a hosted PDF file path to enable one-click downloads."><strong>Download Resume PDF</strong><span class="mono-tag">Attach PDF</span></button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" style="padding-bottom: 140px">
+      <div class="container site-footer__inner">
+        <span>Lakshmi Rajikumar — MCA (2026–2028), Rajagiri College of Social Sciences, Kochi</span>
+        <span class="mono-tag">Kerala, India · lakshmirajikumar005@gmail.com</span>
+      </div>
+    </footer>
+
+    <!-- CLICKABLE FLOOR PATH -->
+    <div class="walker-floor" id="walkerFloor" title="Click anywhere to make Mini Lakshmi walk there!">
+      <span class="walker-floor__line"></span>
+    </div>
+
+    <!-- ROAMING MINI LAKSHMI -->
+    <div class="roaming-mini bubble-left" id="roamingMini" style="left: 82%">
+      <div class="roaming-bubble" id="roamingBubble">
+        <div class="companion-bubble__top">
+          <span class="companion-status"><span class="companion-status__dot"></span><span id="miniStatus">Mini Lakshmi · Waving</span></span>
+          <button type="button" class="companion-close" id="closeBubbleBtn" aria-label="Hide bubble">×</button>
+        </div>
+        <p class="companion-bubble__msg" id="miniMsg">Hey! Welcome to my digital world — updated straight from my latest resume!</p>
+        <p class="companion-bubble__hint" id="miniHint">Or tap anywhere on the bottom path and I’ll stroll right over.</p>
+        <div class="action-bar">
+          <button type="button" class="action-chip" id="actWave">👋 Wave</button>
+          <button type="button" class="action-chip" id="actWalk">👣 Walk</button>
+          <button type="button" class="action-chip action-chip--accent" id="actSpin">↻ Spin</button>
+          <button type="button" class="action-chip" id="actCode">&lt;/&gt; Code</button>
+          <button type="button" class="action-chip" id="actOutfit" title="Switch outfit">👗 Outfit</button>
+          <button type="button" class="action-chip" id="actJump">✦ Jump</button>
+          <button type="button" class="action-chip" id="actRoam">⏸ Roam</button>
+        </div>
+        <div class="companion-pills" style="margin-top:8px;margin-bottom:4px">
+          <a href="#about" class="companion-pill" style="text-decoration:none">About</a>
+          <a href="#experience" class="companion-pill" style="text-decoration:none">Experience</a>
+          <a href="#projects" class="companion-pill" style="text-decoration:none">MediBlock</a>
+          <a href="#contact" class="companion-pill" style="text-decoration:none">Contact</a>
+        </div>
+      </div>
+
+      <button type="button" class="mini-figure-btn" id="miniBtn" title="Click me to jump & wave!">
+        <span class="mini-sparkles" id="miniSparkles" style="display:none"><span>✦</span><span>✧</span><span>★</span></span>
+        <span class="mini-code-float" id="miniCodeFloat" style="display:none">&lt;/&gt;</span>
+        <div class="mini-figure-stage" id="miniStage">
+          <img src="./public/mini-lakshmi-wave-black.png" alt="Mini Lakshmi" class="mini-figure-img" id="miniImg" draggable="false" />
+        </div>
+        <span class="mini-ground-shadow"></span>
+      </button>
+    </div>
+
+    <div class="modal-backdrop" id="modalBackdrop" style="display:none">
+      <div class="modal-card">
+        <button type="button" class="modal-close" id="modalCloseBtn">×</button>
+        <span class="mono-tag" id="modalTag" style="color:var(--cobalt)"></span>
+        <h3 id="modalTitle" style="margin:6px 0 16px;font-family:var(--font-display);font-size:2rem;font-weight:400"></h3>
+        <div id="modalMedia"></div>
+        <p id="modalNote" style="margin:16px 0 0;font-size:14px;color:var(--ink-soft)"></p>
+      </div>
+    </div>
+
+    <script>
+      const OUTFITS = {
+        black: {
+          wave: './public/mini-lakshmi-wave-black.png',
+          walk: './public/mini-lakshmi-turn-black.png',
+          turn: './public/mini-lakshmi-turn-black.png',
+          code: './public/mini-lakshmi-code-black.png'
+        },
+        terracotta: {
+          wave: './public/mini-lakshmi-wave-terracotta.png',
+          walk: './public/mini-lakshmi-turn-terracotta.png',
+          turn: './public/mini-lakshmi-turn-terracotta.png',
+          code: './public/mini-lakshmi-code-terracotta.png'
+        }
+      };
+      let currentOutfit = 'black';
+      let POSES = OUTFITS.black;
+
+      const CHAPTERS = [
+        {
+          id: 'school', step: '01', era: '10th Standard · School', title: 'Early leadership & curiosity',
+          inst: '[School Name Placeholder]', period: '10th Standard', status: 'School Highlight',
+          accent: '#D96B5A', tint: 'coral', x: 12, y: 68, caption: 'school days',
+          summary: 'Served as School Captain in 10th Standard, demonstrating leadership and responsibility — alongside active participation in arts, English recitation, and anchoring.',
+          mini: 'School Captain in 10th Standard! That leadership spark started early.',
+          note: 'Add your school name, board, and favorite memories here if you would like them displayed.',
+          highlights: ['Served as School Captain in 10th Standard', 'Active in arts, English recitation & anchoring', 'School name & year placeholder']
+        },
+        {
+          id: 'higher-sec', step: '02', era: 'Higher Secondary · Science', title: '97.8% in Science Stream',
+          inst: 'Kerala State Board', period: 'Score: 97.8%', status: 'Completed',
+          accent: '#D49A3A', tint: 'amber', x: 38, y: 32, caption: '97.8% milestone',
+          summary: 'Completed Higher Secondary Education in the Science stream under the Kerala State Board with an outstanding score of 97.8%.',
+          mini: '97.8% in Higher Secondary Science — huge milestone!',
+          note: 'Add your higher secondary school name and graduation years anytime.',
+          highlights: ['Science Stream · Kerala State Board', 'Score: 97.8%', 'School name & year placeholder']
+        },
+        {
+          id: 'bca', step: '03', era: 'Undergraduate · BCA', title: 'Bachelor of Computer Applications',
+          inst: 'Devagiri College, Kozhikode', period: '2023 – 2026', status: 'Completed',
+          accent: '#2F7A78', tint: 'teal', x: 64, y: 68, caption: 'devagiri chapter',
+          img: './public/lakshmi-portrait.jpg',
+          summary: 'Completed BCA at Devagiri College, Kozhikode, Kerala (2023–2026), building core foundations in C, Python, HTML, CSS, Data Structures, DBMS, and design.',
+          mini: 'Devagiri College (2023–2026) — Logo Design winner & TechFest sponsor team!',
+          note: 'Add favorite BCA courses, capstone reflections, or campus snapshots.',
+          highlights: ['Winner of college-level Logo Designing Competition', 'Sponsorship Team, CS Department TechFest', 'Academic project: MediBlock (Blockchain)']
+        },
+        {
+          id: 'mca', step: '04', era: 'Postgraduate · MCA', title: 'Master of Computer Applications',
+          inst: 'Rajagiri College of Social Sciences, Kochi', period: '2026 – 2028', status: 'In Progress',
+          accent: '#355C8C', tint: 'slate', x: 88, y: 30, caption: 'present chapter',
+          img: './public/lakshmi-garden.jpg',
+          summary: 'Currently a first-year MCA student at Rajagiri College of Social Sciences, Kochi, Kerala (2026–2028) — eager to build practical software solutions and grow in the IT industry.',
+          mini: 'First-year MCA at Rajagiri (2026–2028) — Kochi chapter unlocked!',
+          note: 'Document ongoing MCA subjects, projects, and upcoming milestones here.',
+          highlights: ['First-Year MCA Student · Kochi, Kerala', 'Certifications: Python Django, UI/UX, Flutter', 'Open to learning, collaboration & IT roles']
+        }
+      ];
+
+      let activeChapterIdx = 3;
+      const canvas = document.getElementById('journeyCanvas');
+      const walker = document.getElementById('journeyWalker');
+      const chapterCard = document.getElementById('chapterCard');
+      const counter = document.getElementById('chapterCounter');
+
+      CHAPTERS.forEach((c, idx) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'journey-stop';
+        btn.style.left = c.x + '%';
+        btn.style.top = c.y + '%';
+        btn.style.setProperty('--stop-accent', c.accent);
+        btn.innerHTML = `<span class="journey-stop__node">${c.step}</span><span class="journey-stop__label"><strong>${c.era}</strong><small>${c.inst}</small></span>`;
+        btn.onclick = () => selectChapter(idx, true);
+        canvas.appendChild(btn);
+      });
+
+      function selectChapter(idx, speak) {
+        activeChapterIdx = idx;
+        const c = CHAPTERS[idx];
+        counter.textContent = c.step + ' / 04';
+        walker.style.left = c.x + '%';
+        walker.style.top = c.y + '%';
+        document.querySelectorAll('.journey-stop').forEach((el, i) => el.classList.toggle('active', i === idx));
+        chapterCard.innerHTML = `
+          <div class="chapter-card__media">
+            <button type="button" class="polaroid chapter-polaroid" style="transform:rotate(-2deg)" onclick='openLightbox(${JSON.stringify({title:c.caption,tag:c.step+' / '+c.era.toUpperCase(),img:c.img||'',note:c.note,tint:c.tint})})'>
+              <span class="polaroid__tape polaroid__tape--teal"></span>
+              <div class="polaroid__frame polaroid__frame--${c.tint}">
+                ${c.img ? `<img src="${c.img}" class="polaroid__photo" alt="${c.caption}" />` : `<span class="polaroid__label">PHOTO PLACEHOLDER</span>`}
+                <span class="polaroid__zoom-badge">+</span>
+              </div>
+              <div class="polaroid__caption"><span class="polaroid__caption-text">${c.caption}</span><span class="polaroid__caption-date">${c.period}</span></div>
+            </button>
+          </div>
+          <div class="chapter-card__content">
+            <div class="chapter-card__badges">
+              <span class="status-badge" style="background:${c.accent}1A;color:${c.accent}">${c.status}</span>
+              <span class="mono-tag" style="color:var(--ink-muted)">${c.period}</span>
+            </div>
+            <h3>${c.title}</h3>
+            <p class="chapter-card__inst">${c.inst}</p>
+            <p class="chapter-card__summary">${c.summary}</p>
+            <div class="mini-whisper"><span class="mini-whisper__tag">Mini Lakshmi says:</span> “${c.mini}”</div>
+            <ul class="placeholder-list" style="margin-top:16px">${c.highlights.map(h => `<li>✦ <span>${h}</span></li>`).join('')}</ul>
+          </div>`;
+        if (speak) {
+          miniBubble.style.display = 'block';
+          miniMsg.textContent = c.mini;
+          walkTo(c.x < 50 ? 16 : 82, 'wave');
+        }
+      }
+      selectChapter(3, false);
+
+      document.getElementById('prevChapterBtn').onclick = () => selectChapter((activeChapterIdx + 3) % 4, true);
+      document.getElementById('nextChapterBtn').onclick = () => selectChapter((activeChapterIdx + 1) % 4, true);
+      document.querySelectorAll('[data-jump-chapter]').forEach(btn => {
+        btn.onclick = () => {
+          const i = CHAPTERS.findIndex(c => c.id === btn.dataset.jumpChapter);
+          selectChapter(i, true);
+          document.getElementById('about').scrollIntoView({ behavior: 'smooth' });
+        };
+      });
+
+      const SCRAP = [
+        { id:'s1', title:'garden pause', tag:'ENTRY 01', date:'Lakshmi', img:'./public/lakshmi-garden.jpg', tint:'teal', tilt:-2.4, note:'Captured in the garden wearing the black floral kurta — drag to rearrange!' },
+        { id:'s2', title:'terracotta glow', tag:'ENTRY 02', date:'Lakshmi', img:'./public/lakshmi-portrait.jpg', tint:'amber', tilt:2.1, note:'Sunny portrait in the terracotta embroidered kurta — click to enlarge!' },
+        { id:'s3', title:'devagiri memories', tag:'ENTRY 03', date:'2023–2026', img:'', tint:'coral', tilt:-1.5, note:'Reserved for a campus photo from Devagiri College, Kozhikode (2023–2026).' },
+        { id:'s4', title:'rajagiri chapter', tag:'ENTRY 04', date:'2026–2028', img:'', tint:'slate', tilt:2.6, note:'Reserved for a snapshot from Rajagiri College of Social Sciences, Kochi (2026–2028).' }
+      ];
+      const wall = document.getElementById('scrapbookWall');
+      const cards = [];
+      SCRAP.forEach((s, idx) => {
+        const el = document.createElement('div');
+        el.className = 'polaroid draggable-polaroid';
+        el.style.transform = `translate(0px,0px) rotate(${s.tilt}deg)`;
+        el.innerHTML = `<span class="polaroid__tape ${idx%3===1?'polaroid__tape--teal':idx%3===2?'polaroid__tape--coral':''}"></span>
+          <div class="polaroid__frame polaroid__frame--${s.tint}">
+            ${s.img ? `<img src="${s.img}" class="polaroid__photo" draggable="false" alt="${s.title}" />` : `<span class="polaroid__label">PHOTO PLACEHOLDER</span>`}
+            <span class="polaroid__drag-chip">⋮⋮</span>
+            <span class="polaroid__zoom-badge">+</span>
+          </div>
+          <div class="polaroid__caption"><span class="polaroid__caption-text">${s.title}</span><span class="polaroid__caption-date">${s.date}</span></div>`;
+        let bx=0,by=0,sx=0,sy=0,drag=false,moved=false;
+        el.onpointerdown = e => { drag=true; moved=false; sx=e.clientX; sy=e.clientY; el.setPointerCapture(e.pointerId); };
+        el.onpointermove = e => {
+          if (!drag) return;
+          const dx=e.clientX-sx, dy=e.clientY-sy;
+          if (Math.abs(dx)>4 || Math.abs(dy)>4) moved=true;
+          el.style.transform = `translate(${bx+dx}px,${by+dy}px) rotate(${s.tilt}deg)`;
+        };
+        el.onpointerup = e => {
+          if (!drag) return; drag=false;
+          bx += e.clientX-sx; by += e.clientY-sy;
+          if (!moved) openLightbox(s);
+        };
+        el._reset = () => { bx=0; by=0; el.style.transform = `translate(0px,0px) rotate(${s.tilt}deg)`; };
+        wall.appendChild(el); cards.push(el);
+      });
+      document.getElementById('resetDeskBtn').onclick = () => cards.forEach(c => c._reset());
+
+      const backdrop = document.getElementById('modalBackdrop');
+      function openLightbox(item) {
+        document.getElementById('modalTag').textContent = item.tag || 'PREVIEW';
+        document.getElementById('modalTitle').textContent = item.title;
+        document.getElementById('modalNote').textContent = item.note || '';
+        document.getElementById('modalMedia').innerHTML = item.img
+          ? `<img src="${item.img}" style="width:100%;max-height:420px;object-fit:cover;border-radius:10px" />`
+          : `<div class="polaroid__frame polaroid__frame--${item.tint||'slate'}" style="border-radius:10px;min-height:220px"><span class="polaroid__label">PHOTO PLACEHOLDER</span></div>`;
+        backdrop.style.display = 'flex';
+      }
+      document.getElementById('modalCloseBtn').onclick = () => backdrop.style.display = 'none';
+      backdrop.onclick = e => { if (e.target === backdrop) backdrop.style.display = 'none'; };
+      document.querySelectorAll('[data-lb-title]').forEach(btn => {
+        btn.onclick = () => openLightbox({ title:btn.dataset.lbTitle, tag:btn.dataset.lbTag, img:btn.dataset.lbImg, note:btn.dataset.lbNote });
+      });
+      document.querySelectorAll('[data-notice]').forEach(btn => {
+        btn.onclick = () => openLightbox({ title:btn.dataset.notice, tag:'NOTE', note:btn.dataset.msg });
+      });
+
+      const mini = document.getElementById('roamingMini');
+      const miniStage = document.getElementById('miniStage');
+      const miniImg = document.getElementById('miniImg');
+      const miniBtn = document.getElementById('miniBtn');
+      const miniBubble = document.getElementById('roamingBubble');
+      const miniStatus = document.getElementById('miniStatus');
+      const miniMsg = document.getElementById('miniMsg');
+      const miniSpark = document.getElementById('miniSparkles');
+      const miniCode = document.getElementById('miniCodeFloat');
+      const floor = document.getElementById('walkerFloor');
+
+      let posX = 82, facing = 'left', pose = 'wave', roam = true, spinning = false, walkTimer = null;
+
+      function renderMini(spinDeg=0) {
+        mini.style.left = posX + '%';
+        mini.classList.toggle('bubble-left', posX > 52);
+        mini.classList.toggle('bubble-right', posX <= 52);
+        miniImg.src = POSES[pose];
+        const flip = (pose === 'walk' || pose === 'turn') && facing === 'left' ? -1 : 1;
+        miniStage.style.transform = `scaleX(${flip}) rotateY(${spinDeg}deg)`;
+        miniCode.style.display = pose === 'code' ? 'block' : 'none';
+        miniBtn.classList.toggle('is-coding', pose === 'code');
+      }
+
+      function walkTo(targetPct, arrivePose='wave', arriveMsg='') {
+        const clamped = Math.max(8, Math.min(90, targetPct));
+        const start = posX, dist = Math.abs(clamped - start);
+        if (dist < 2) { pose = arrivePose; renderMini(); return; }
+        clearInterval(walkTimer);
+        facing = clamped >= start ? 'right' : 'left';
+        pose = 'walk';
+        miniBtn.classList.add('is-walking');
+        miniStatus.textContent = 'Mini Lakshmi · Walking';
+        const dur = Math.max(650, Math.min(2500, dist * 32));
+        const t0 = performance.now();
+        let stepCount = 0;
+        walkTimer = setInterval(() => {
+          const p = Math.min(1, (performance.now() - t0) / dur);
+          const e = p < 0.5 ? 2*p*p : 1 - Math.pow(-2*p+2, 2)/2;
+          posX = start + (clamped - start) * e;
+          renderMini();
+          if (Math.random() > 0.35 && p > 0.05 && p < 0.95) {
+            stepCount++;
+            const f = document.createElement('span');
+            f.className = 'walker-footstep walker-footstep--' + (stepCount%2?'left':'right');
+            f.style.left = posX + '%';
+            floor.appendChild(f);
+            setTimeout(() => f.remove(), 1750);
+          }
+          if (p >= 1) {
+            clearInterval(walkTimer);
+            miniBtn.classList.remove('is-walking');
+            pose = arrivePose;
+            miniStatus.textContent = 'Mini Lakshmi · Online';
+            if (arriveMsg) miniMsg.textContent = arriveMsg;
+            renderMini();
+          }
+        }, 32);
+      }
+
+      function triggerSpin() {
+        if (spinning) return;
+        clearInterval(walkTimer); spinning = true;
+        miniBubble.style.display = 'block';
+        miniStatus.textContent = 'Mini Lakshmi · Turning!';
+        miniMsg.textContent = 'Doing a turnaround — front, side, back peek, and front again!';
+        [[0,'wave','right',0],[230,'walk','right',18],[480,'turn','right',0],[800,'turn','left',0],[1100,'walk','left',-18],[1350,'wave','right',0]].forEach(([d,p,f,deg]) => {
+          setTimeout(() => { pose=p; facing=f; renderMini(deg); }, d);
+        });
+        setTimeout(() => { spinning=false; miniStatus.textContent='Mini Lakshmi · Online'; renderMini(0); }, 1500);
+      }
+
+      function triggerJump() {
+        miniBubble.style.display = 'block';
+        miniBtn.classList.remove('is-jumping'); void miniBtn.offsetWidth;
+        miniBtn.classList.add('is-jumping');
+        miniSpark.style.display = 'flex';
+        miniMsg.textContent = 'Reach Lakshmi at lakshmirajikumar005@gmail.com or click any floor spot to guide me!';
+        setTimeout(() => { miniSpark.style.display = 'none'; }, 900);
+      }
+
+      floor.onclick = e => {
+        const pct = (e.clientX / window.innerWidth) * 100;
+        miniBubble.style.display = 'block';
+        walkTo(pct, 'wave', 'Made it! Explore Experience, Skills, or MediBlock!');
+      };
+
+      document.getElementById('actWave').onclick = () => { clearInterval(walkTimer); pose='wave'; renderMini(); miniMsg.textContent='Hey! I’m Mini Lakshmi — updated straight from the latest resume!'; };
+      document.getElementById('actWalk').onclick = () => { walkTo(posX > 50 ? 15 : 83, 'wave', 'Nice stroll! Click Experience or MediBlock anytime.'); };
+      document.getElementById('actSpin').onclick = triggerSpin;
+      document.getElementById('actCode').onclick = () => { clearInterval(walkTimer); pose='code'; renderMini(); miniStatus.textContent='Mini Lakshmi · Coding'; miniMsg.textContent='Coding mode: C, Python, HTML, CSS, Django (Basics) & MediBlock!'; };
+      document.getElementById('actOutfit').onclick = () => {
+        currentOutfit = currentOutfit === 'black' ? 'terracotta' : 'black';
+        POSES = OUTFITS[currentOutfit];
+        document.getElementById('journeyWalkerImg').src = POSES.wave;
+        renderMini();
+      };
+      document.getElementById('actJump').onclick = triggerJump;
+      document.getElementById('actRoam').onclick = e => {
+        roam = !roam;
+        e.currentTarget.textContent = roam ? '⏸ Roam' : '▶ Stay';
+      };
+      document.getElementById('closeBubbleBtn').onclick = () => miniBubble.style.display = 'none';
+      miniBtn.onclick = () => { miniBubble.style.display = 'block'; triggerJump(); };
+
+      setInterval(() => {
+        if (!roam || spinning) return;
+        const target = 14 + Math.random() * 72;
+        if (Math.abs(target - posX) > 16) walkTo(target, pose === 'code' ? 'code' : 'wave');
+      }, 11500);
+
+      window.addEventListener('scroll', () => {
+        document.getElementById('siteNav').classList.toggle('scrolled', window.scrollY > 12);
+      }, { passive: true });
+      const obs = new IntersectionObserver(entries => {
+        const hit = entries.filter(e => e.isIntersecting).sort((a,b) => b.intersectionRatio - a.intersectionRatio)[0];
+        if (!hit) return;
+        document.querySelectorAll('.nav-link').forEach(a => a.classList.toggle('active', a.dataset.nav === hit.target.id));
+      }, { rootMargin: '-25% 0px -50% 0px', threshold: [0.15, 0.4] });
+      ['about','experience','skills','projects','scrapbook','achievements','contact'].forEach(id => {
+        const el = document.getElementById(id); if (el) obs.observe(el);
+      });
+    </script>
+  </body>
+</html>
